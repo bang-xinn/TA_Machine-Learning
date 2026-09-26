@@ -1,0 +1,7 @@
+﻿,precision,recall,f1-score,support
+Tidak Direkomendasikan,1.0,1.0,1.0,71.0
+Dipertimbangkan,1.0,1.0,1.0,167.0
+Direkomendasikan,1.0,1.0,1.0,92.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,330.0
+weighted avg,1.0,1.0,1.0,330.0

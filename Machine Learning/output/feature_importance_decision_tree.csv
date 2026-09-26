@@ -1,0 +1,8 @@
+﻿Fitur,Importance
+numeric__Rating,0.6691574640104908
+numeric__Panjang_Ulasan,0.13682214770016907
+numeric__Confidence,0.09525046765955375
+numeric__Jumlah_Kata,0.08171133794057248
+categorical__Sentimen_negatif,0.017058582689213984
+categorical__Sentimen_positif,0.0
+categorical__Sentimen_netral,0.0

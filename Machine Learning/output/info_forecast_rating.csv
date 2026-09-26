@@ -1,0 +1,13 @@
+Parameter,Value
+Algoritma,Linear Regression
+Metode Validasi,Walk-forward chronological validation
+Tanggal Data Terakhir,2026-02-27
+Periode Historis Awal,2025-08-27
+Periode Historis Akhir,2026-02-27
+Jumlah Data,1647
+Jumlah Bulan Historis,7
+Jumlah Bulan Forecast,6
+Forecast Awal,2026-03
+Forecast Akhir,2026-08
+Intercept,2.7620142857142858
+Coefficient,0.02839642857142859

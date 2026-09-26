@@ -1,0 +1,12 @@
+﻿Metric,Value
+Accuracy,0.7
+Precision Macro,0.49350649350649345
+Recall Macro,0.5294117647058824
+F1-Score Macro,0.5090337784760409
+Precision Weighted,0.677056277056277
+Recall Weighted,0.7
+F1-Score Weighted,0.6864100549882168
+Baseline Accuracy,0.5666666666666667
+Baseline Macro-F1,0.24113475177304966
+Improvement Accuracy,0.1333333333333333
+Improvement Macro-F1,0.26789902670299126

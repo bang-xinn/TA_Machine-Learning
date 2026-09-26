@@ -1,0 +1,7 @@
+|--- Rating <= 2.50
+|   |--- class: 0
+|--- Rating >  2.50
+|   |--- Rating <= 3.50
+|   |   |--- class: 1
+|   |--- Rating >  3.50
+|   |   |--- class: 2
